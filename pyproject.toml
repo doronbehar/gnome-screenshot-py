@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gnome-screenshot-py"
+version = "0.1.0"
+description = "Minimal gnome-screenshot CLI stand-in built on the XDG desktop portal"
+requires-python = ">=3.9"
+dependencies = ["PyGObject"]
+
+[project.scripts]
+gnome-screenshot = "gnome_screenshot_py:entry"
+
+[tool.setuptools]
+package-dir = { gnome_screenshot_py = "src" }
+packages = ["gnome_screenshot_py"]
